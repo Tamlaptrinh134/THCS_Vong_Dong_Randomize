@@ -46,8 +46,23 @@ h3 {
     background-color: #164b80;
     box-shadow: 0px 0px 20px #164b80;
 }
+#button_leave {
+    display: block;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    margin: 5px auto;
+    padding: 10px 10px;
+    font-size: 1em;
+    background-color: #ff2600;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0px 0px 20px #ff2600;
+}
 #button_container {
-    display: flex;
+    display: flex !important;
     justify-content: center;
     gap: 20px;
     margin-top: 50px;
@@ -91,4 +106,45 @@ h3 {
 #button_container #button_khoi9:hover {
     background-color: #6a0dad;
     box-shadow: 0px 0px 20px #6a0dad;
+}
+#roll_khoi {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+.lopspan {
+    flex: 0 1 calc(33.333% - 20px); 
+    padding: 20px 20px;
+    height: 150px;
+    font-size: 2em;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    background-color: #333333;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px #333333;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-sizing: border-box;
+}
+#count {
+    display: flex;            
+    align-items: center;
+    justify-content: center;   
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.7); 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;            
+}
+#count h1 {
+    margin: 0;                
+    font-size: 150px;
+    color: white;
 }
